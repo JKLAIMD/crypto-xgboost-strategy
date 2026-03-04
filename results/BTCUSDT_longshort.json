@@ -1,0 +1,9 @@
+{
+  "sharpe_ratio": 1.0309047275987293,
+  "total_return": 0.008981965659388698,
+  "max_drawdown": -0.08703251472123134,
+  "final_capital": 10089.819656593887,
+  "thresh_long": 0.4,
+  "thresh_short": 0.4,
+  "val_sharpe": 18.262398237663184
+}
